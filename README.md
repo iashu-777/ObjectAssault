@@ -51,14 +51,6 @@ Focus was placed on writing maintainable and extensible gameplay code.
 
 ---
 
-## Gameplay Demo
-
-🎥 Gameplay Video: *(Add YouTube link here)*  
-🎮 Playable Build: *(Add Drive link here)*  
-
-> Games are meant to be played, not just described.
-
----
 
 ## Tech Stack
 
